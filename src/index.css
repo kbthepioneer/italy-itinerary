@@ -49,3 +49,10 @@ td {
   background-color: #ffe5cc;
   color: #7a3600;
 }
+
+.Event h6 {
+  margin: 2px 6px 4px 6px;
+  font-size: 11px;
+  font-weight: normal;
+  opacity: 0.8;
+}
