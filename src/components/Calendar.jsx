@@ -1,3 +1,5 @@
+import Event from './Event';
+
 const Calendar = () => {
   return (
     <div className="Calendar">
@@ -17,7 +19,8 @@ const Calendar = () => {
         <tbody>
           <tr>
             <td className="time">8 am</td>
-            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            <Event />
+            <td></td><td></td><td></td><td></td><td></td><td></td>
           </tr>
           <tr>
             <td className="time">9 am</td>
