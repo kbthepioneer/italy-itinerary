@@ -19,3 +19,33 @@ td {
 .time {
   height: 40px;
 }
+
+.Event {
+  border-radius: 8px;
+  vertical-align: top;
+}
+
+.Event h5 {
+  margin: 4px 6px;
+  font-size: 13px;
+}
+
+.Event.green {
+  background-color: #d4edda;
+  color: #1a5c2e;
+}
+
+.Event.blue {
+  background-color: #cce5ff;
+  color: #003d80;
+}
+
+.Event.pink {
+  background-color: #f8d7e3;
+  color: #7a1c3e;
+}
+
+.Event.orange {
+  background-color: #ffe5cc;
+  color: #7a3600;
+}

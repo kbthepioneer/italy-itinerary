@@ -19,7 +19,7 @@ const Calendar = () => {
         <tbody>
           <tr>
             <td className="time">8 am</td>
-            <Event />
+            <Event event='Arrive in Rome ✈️' color='green' />
             <td></td><td></td><td></td><td></td><td></td><td></td>
           </tr>
           <tr>
